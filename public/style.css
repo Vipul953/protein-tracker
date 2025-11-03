@@ -1,0 +1,186 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;   
+}
+
+body{
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container{
+    background: rgb(200, 132, 143);
+    max-width: 500px;
+    width: 100%;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.top h1{
+    text-align: center;
+    color: antiquewhite;
+    padding-top: 30px;
+}
+
+.top p{
+    text-align: center;
+    padding-top: 10px;
+    color: wheat;
+}
+
+.mid{
+    background: lightcoral;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    margin: 45px auto 15px;
+    border-radius: 10px; 
+}
+
+#meal_name, #protein_grams {
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    text-decoration: none;
+}
+
+#addMealBtn{
+            margin-bottom: 10px;
+            padding: 10px;
+            border-radius: 10px;
+            border: none;
+            outline: none;
+            text-decoration: none;
+            background: rgb(167, 72, 172);
+            color: white;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+}
+
+
+        #addMealBtn:hover{
+            transform: scale(1.01);
+            background: rgb(139, 35, 145);
+            box-shadow: 0 6px 15px rgba(157, 56, 162, 0.2)
+        }
+
+        .tracker{
+            background: lightgreen;
+            width: 90%;
+            margin: 60px auto;
+            border-radius: 10px;
+            padding: 10px;
+        }
+
+          .progressInfo{
+            text-decoration: none;
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+        }
+
+        .progressBarContainer{
+            text-align: center;
+            margin: 20px auto 15px;
+        }
+
+        #progressBar{
+            width: 90%;
+            height: 30px;
+            -webkit-appearance: none;
+            appearance: none;
+            border-radius: 10px;
+            overflow: hidden;
+            
+        }
+
+        #progressBar::-webkit-progress-value{
+            background: linear-gradient(90deg, rgb(167, 72, 172), rgb(139, 35, 145));
+            border-radius: 10px;
+        }
+
+        #progressBar::-moz-progress-bar{
+            background: linear-gradient(90deg, rgb(167, 72, 172), rgb(139, 35, 145));
+            border-radius: 10px;
+        }
+
+        .bottomTwo h2{
+            margin-left: 25px;
+            color: antiquewhite;
+            padding-bottom: 20px;
+        }
+
+        .meal-item{
+            background: lightcoral;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 10px 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: transform 0.2s;
+        }
+
+        .meal-item:hover{
+            transform: translateX(transform 0.2s)
+        }
+
+        .meal-info{
+            flex: 1;
+        }
+
+        .meal-name{
+            font-size: 1.1em;
+            font-weight: 600;
+            color: white;
+            margin-bottom: 5px;
+        }
+
+        .meal-protein{
+            font-size: 1em;
+            font-weight: bold;
+            color: rgb(139, 35, 145);
+        }
+
+        .edit-btn, .delete-btn{
+            padding: 8px 15px;
+            border: none;
+            border-radius: 8px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .edit-btn{
+            background: #4caf50;
+            color: white;
+        }
+
+        .edit-btn:hover{
+            background:  #45a049;
+        }
+
+        .delete-btn{
+            background: #f44336;
+            color: white;
+        }
+
+        .delete-btn:hover{
+            background: #da190b;
+        }
+
+        .empty-state{
+            text-align: center;
+            color: wheat;
+            padding: 20px;
+            font-size: 1.5em;
+            
+        }
+
+

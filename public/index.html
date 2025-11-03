@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protein Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+       <div class="top">
+            <h1>🥩 Protein Tracker</h1>
+            <p>Track your daily protein intake</p>
+       </div>
+       <div class="mid">
+            <input id="meal_name" placeholder="Search for food (eg. chicken, eggs, etc)" type="text">
+            <input id="protein_grams" placeholder="Protein in grams" type="number" step="0.1">
+            <button id="addMealBtn" type="button">Add Meal</button>
+       </div>
+       <div class="bottomOne">
+            <div class="tracker">
+                <div class="progressInfo">
+                    <div class="progressMeal">
+                        <h1 id="mealCount">0</h1>
+                        <p>Meals</p>
+                    </div>
+                    <div class="progressProtein">
+                        <h1 id="totalProtein">0g</h1>
+                        <p>Total Protein</p>
+                    </div>
+                    <div class="progressGoal">
+                        <h1 id="goalProgress">0%</h1>
+                        <p>Goal Progress</p>
+                    </div>
+                </div>
+                <div class="progressBarContainer">
+                    <progress id="progressBar" value="0" max="100"></progress>
+                </div>
+            </div>
+       </div>
+       <div class="bottomTwo">
+            <h2>Today's Meals</h2>
+            <div id="mealsContainer">
+                <div class="empty-state">🍽️ No meals logged yet today</div>
+            </div>
+       </div>
+    </div>
+<script src="index.js"></script>
+</body>
+</html>
